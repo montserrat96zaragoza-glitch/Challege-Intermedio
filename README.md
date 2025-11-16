@@ -1,12 +1,12 @@
-Predicción de Calidad del Vino con PySpark (Resumen)
+**Predicción de Calidad del Vino con PySpark (Resumen)**
 
 Este proyecto construye un modelo de Regresión Logística en PySpark para predecir si un vino es bueno (≥7) o malo (<7) utilizando datos fisicoquímicos de los datasets Wine Quality Red y White.
 
- Objetivo
+** Objetivo**
 
 Clasificar la calidad del vino y conocer qué variables químicas influyen más en dicha calidad.
 
-Datos
+**Datos**
 
 Características analizadas:
 
@@ -31,8 +31,8 @@ pH
 sulfatos
 
 alcohol
-
-Etiqueta:
+**
+Etiqueta:**
 
 1 = vino bueno
 
@@ -55,7 +55,8 @@ Evaluación del modelo
 Análisis de coeficientes
 
  
- Resultados Principales
+ **Resultados Principales**
+ 
 ✔ Métricas del modelo
 
 AUC: 0.820
@@ -84,7 +85,7 @@ acidez volátil
 
 dióxido de azufre total
 
-Conclusión breve
+**Conclusión breve**
 
 El dataset contiene mayormente vinos de calidad baja, pero el modelo logra un desempeño sólido (AUC 0.82).
 Las características químicas muestran relaciones claras con la calidad, especialmente alcohol, azúcar y acidez.
